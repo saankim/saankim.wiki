@@ -28,7 +28,7 @@ $$
 
 
 ## 신경과학 관점: Spike Time Dependent Plasticity
-![[assets/Pasted image 20220907205519.png]]
+![[Pasted image 20220907205519.png]]
 Presynaptic neuron이 흥분하고, 그에 이어서 postsynaptic neuron이 흥분하면 가중치가 증가하며, 이때 시간 각견이 짧을수록 더 가중치를 크게 증가시킨다. 반대로, postsynaptic neuron이 먼저 흥분하고 그에 이어서 presynaptic neuron이 흥분한다면 가중치를 깎는다.
 
 
