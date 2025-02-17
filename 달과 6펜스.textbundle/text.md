@@ -3,7 +3,8 @@
 독후감
 
 Math test
-$$$$
+
+$$F[h] (t) \equiv \int_{-\infty}^{\infty} e^{-2 \pi i t x} h(x) \mathrm{d} x$$
 
 Image test
 ![][image-1]
